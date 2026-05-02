@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+weather:
+  api:
+    key: ${OPENWEATHER_KEY:default_missing_key}
+    base-url: https://api.openweathermap.org/data/2.5
+
+checkwx:
+  api:
+    key: ${CHECKWX_KEY:default_missing_key}
+    base-url: https://api.checkwx.com/metar
